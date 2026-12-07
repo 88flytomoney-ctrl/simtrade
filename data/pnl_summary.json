@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T12:49:47+08:00",
+  "last_updated": "2026-12-08T06:22:22+08:00",
   "holdings": {
     "HK:00992": {
       "market": "HK",
@@ -7,13 +7,13 @@
       "currency": "HKD",
       "holding_volume": 1000.0,
       "avg_cost": 34.06,
-      "current_price": 19.03,
+      "current_price": 18.35,
       "price_date": "2026-12-07",
-      "current_value": 19030.0,
+      "current_value": 18350.0,
       "total_bought_cost": 34060.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": -15030.0,
-      "total_pnl": -15030.0
+      "unrealized_pnl": -15710.0,
+      "total_pnl": -15710.0
     },
     "HK:06869": {
       "market": "HK",
@@ -21,13 +21,13 @@
       "currency": "HKD",
       "holding_volume": 100.0,
       "avg_cost": 131.0,
-      "current_price": 81.6,
+      "current_price": 80.9,
       "price_date": "2026-12-07",
-      "current_value": 8160.0,
+      "current_value": 8090.0,
       "total_bought_cost": 13100.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": -4940.0,
-      "total_pnl": -4940.0
+      "unrealized_pnl": -5010.0,
+      "total_pnl": -5010.0
     },
     "US:AAPL": {
       "market": "US",
@@ -35,21 +35,21 @@
       "currency": "USD",
       "holding_volume": 10.0,
       "avg_cost": 301.0,
-      "current_price": 345.87,
-      "price_date": "2026-12-04",
-      "current_value": 3458.7,
+      "current_price": 349.46,
+      "price_date": "2026-12-07",
+      "current_value": 3494.6,
       "total_bought_cost": 3010.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": 448.7,
-      "total_pnl": 448.7
+      "unrealized_pnl": 484.6,
+      "total_pnl": 484.6
     }
   },
   "hk_total_invested": 47160.0,
-  "hk_current_value": 27190.0,
+  "hk_current_value": 26440.0,
   "hk_realized_pnl": 0.0,
-  "hk_unrealized_pnl": -19970.0,
+  "hk_unrealized_pnl": -20720.0,
   "us_total_invested": 3010.0,
-  "us_current_value": 3458.7,
+  "us_current_value": 3494.6,
   "us_realized_pnl": 0.0,
-  "us_unrealized_pnl": 448.7
+  "us_unrealized_pnl": 484.6
 }
