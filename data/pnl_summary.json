@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T19:44:23+08:00",
+  "last_updated": "2026-12-11T10:13:34+08:00",
   "holdings": {
     "HK:00992": {
       "market": "HK",
@@ -7,13 +7,13 @@
       "currency": "HKD",
       "holding_volume": 1000.0,
       "avg_cost": 34.06,
-      "current_price": 18.37,
-      "price_date": "2026-12-10",
-      "current_value": 18370.0,
+      "current_price": 16.87,
+      "price_date": "2026-12-11",
+      "current_value": 16870.0,
       "total_bought_cost": 34060.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": -15690.0,
-      "total_pnl": -15690.0
+      "unrealized_pnl": -17190.0,
+      "total_pnl": -17190.0
     },
     "HK:06869": {
       "market": "HK",
@@ -21,13 +21,13 @@
       "currency": "HKD",
       "holding_volume": 100.0,
       "avg_cost": 131.0,
-      "current_price": 81.25,
-      "price_date": "2026-12-10",
-      "current_value": 8125.0,
+      "current_price": 76.35,
+      "price_date": "2026-12-11",
+      "current_value": 7635.0,
       "total_bought_cost": 13100.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": -4975.0,
-      "total_pnl": -4975.0
+      "unrealized_pnl": -5465.0,
+      "total_pnl": -5465.0
     },
     "US:AAPL": {
       "market": "US",
@@ -45,9 +45,9 @@
     }
   },
   "hk_total_invested": 47160.0,
-  "hk_current_value": 26495.0,
+  "hk_current_value": 24505.0,
   "hk_realized_pnl": 0.0,
-  "hk_unrealized_pnl": -20665.0,
+  "hk_unrealized_pnl": -22655.0,
   "us_total_invested": 3010.0,
   "us_current_value": 3522.7,
   "us_realized_pnl": 0.0,
