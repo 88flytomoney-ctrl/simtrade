@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T10:13:34+08:00",
+  "last_updated": "2026-12-11T20:27:55+08:00",
   "holdings": {
     "HK:00992": {
       "market": "HK",
@@ -7,13 +7,13 @@
       "currency": "HKD",
       "holding_volume": 1000.0,
       "avg_cost": 34.06,
-      "current_price": 16.87,
+      "current_price": 16.82,
       "price_date": "2026-12-11",
-      "current_value": 16870.0,
+      "current_value": 16820.0,
       "total_bought_cost": 34060.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": -17190.0,
-      "total_pnl": -17190.0
+      "unrealized_pnl": -17240.0,
+      "total_pnl": -17240.0
     },
     "HK:06869": {
       "market": "HK",
@@ -21,13 +21,13 @@
       "currency": "HKD",
       "holding_volume": 100.0,
       "avg_cost": 131.0,
-      "current_price": 76.35,
+      "current_price": 78.2,
       "price_date": "2026-12-11",
-      "current_value": 7635.0,
+      "current_value": 7820.0,
       "total_bought_cost": 13100.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": -5465.0,
-      "total_pnl": -5465.0
+      "unrealized_pnl": -5280.0,
+      "total_pnl": -5280.0
     },
     "US:AAPL": {
       "market": "US",
@@ -35,21 +35,21 @@
       "currency": "USD",
       "holding_volume": 10.0,
       "avg_cost": 301.0,
-      "current_price": 352.27,
-      "price_date": "2026-12-09",
-      "current_value": 3522.7,
+      "current_price": 341.43,
+      "price_date": "2026-12-10",
+      "current_value": 3414.3,
       "total_bought_cost": 3010.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": 512.7,
-      "total_pnl": 512.7
+      "unrealized_pnl": 404.3,
+      "total_pnl": 404.3
     }
   },
   "hk_total_invested": 47160.0,
-  "hk_current_value": 24505.0,
+  "hk_current_value": 24640.0,
   "hk_realized_pnl": 0.0,
-  "hk_unrealized_pnl": -22655.0,
+  "hk_unrealized_pnl": -22520.0,
   "us_total_invested": 3010.0,
-  "us_current_value": 3522.7,
+  "us_current_value": 3414.3,
   "us_realized_pnl": 0.0,
-  "us_unrealized_pnl": 512.7
+  "us_unrealized_pnl": 404.3
 }
