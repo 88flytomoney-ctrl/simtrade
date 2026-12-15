@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T19:10:59+08:00",
+  "last_updated": "2026-12-15T13:58:18+08:00",
   "holdings": {
     "HK:00992": {
       "market": "HK",
@@ -7,13 +7,13 @@
       "currency": "HKD",
       "holding_volume": 1000.0,
       "avg_cost": 34.06,
-      "current_price": 17.04,
-      "price_date": "2026-12-14",
-      "current_value": 17040.0,
+      "current_price": 16.99,
+      "price_date": "2026-12-15",
+      "current_value": 16990.0,
       "total_bought_cost": 34060.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": -17020.0,
-      "total_pnl": -17020.0
+      "unrealized_pnl": -17070.0,
+      "total_pnl": -17070.0
     },
     "HK:06869": {
       "market": "HK",
@@ -21,13 +21,13 @@
       "currency": "HKD",
       "holding_volume": 100.0,
       "avg_cost": 131.0,
-      "current_price": 79.65,
-      "price_date": "2026-12-14",
-      "current_value": 7965.0,
+      "current_price": 80.35,
+      "price_date": "2026-12-15",
+      "current_value": 8035.0,
       "total_bought_cost": 13100.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": -5135.0,
-      "total_pnl": -5135.0
+      "unrealized_pnl": -5065.0,
+      "total_pnl": -5065.0
     },
     "US:AAPL": {
       "market": "US",
@@ -35,21 +35,21 @@
       "currency": "USD",
       "holding_volume": 10.0,
       "avg_cost": 301.0,
-      "current_price": 338.65,
-      "price_date": "2026-12-11",
-      "current_value": 3386.5,
+      "current_price": 332.67,
+      "price_date": "2026-12-14",
+      "current_value": 3326.7,
       "total_bought_cost": 3010.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": 376.5,
-      "total_pnl": 376.5
+      "unrealized_pnl": 316.7,
+      "total_pnl": 316.7
     }
   },
   "hk_total_invested": 47160.0,
-  "hk_current_value": 25005.0,
+  "hk_current_value": 25025.0,
   "hk_realized_pnl": 0.0,
-  "hk_unrealized_pnl": -22155.0,
+  "hk_unrealized_pnl": -22135.0,
   "us_total_invested": 3010.0,
-  "us_current_value": 3386.5,
+  "us_current_value": 3326.7,
   "us_realized_pnl": 0.0,
-  "us_unrealized_pnl": 376.5
+  "us_unrealized_pnl": 316.7
 }
