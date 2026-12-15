@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T13:58:18+08:00",
+  "last_updated": "2026-12-16T01:13:19+08:00",
   "holdings": {
     "HK:00992": {
       "market": "HK",
@@ -7,13 +7,13 @@
       "currency": "HKD",
       "holding_volume": 1000.0,
       "avg_cost": 34.06,
-      "current_price": 16.99,
+      "current_price": 17.3,
       "price_date": "2026-12-15",
-      "current_value": 16990.0,
+      "current_value": 17300.0,
       "total_bought_cost": 34060.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": -17070.0,
-      "total_pnl": -17070.0
+      "unrealized_pnl": -16760.0,
+      "total_pnl": -16760.0
     },
     "HK:06869": {
       "market": "HK",
@@ -21,13 +21,13 @@
       "currency": "HKD",
       "holding_volume": 100.0,
       "avg_cost": 131.0,
-      "current_price": 80.35,
+      "current_price": 81.5,
       "price_date": "2026-12-15",
-      "current_value": 8035.0,
+      "current_value": 8150.0,
       "total_bought_cost": 13100.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": -5065.0,
-      "total_pnl": -5065.0
+      "unrealized_pnl": -4950.0,
+      "total_pnl": -4950.0
     },
     "US:AAPL": {
       "market": "US",
@@ -35,21 +35,21 @@
       "currency": "USD",
       "holding_volume": 10.0,
       "avg_cost": 301.0,
-      "current_price": 332.67,
-      "price_date": "2026-12-14",
-      "current_value": 3326.7,
+      "current_price": 329.44,
+      "price_date": "2026-12-15",
+      "current_value": 3294.4,
       "total_bought_cost": 3010.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": 316.7,
-      "total_pnl": 316.7
+      "unrealized_pnl": 284.4,
+      "total_pnl": 284.4
     }
   },
   "hk_total_invested": 47160.0,
-  "hk_current_value": 25025.0,
+  "hk_current_value": 25450.0,
   "hk_realized_pnl": 0.0,
-  "hk_unrealized_pnl": -22135.0,
+  "hk_unrealized_pnl": -21710.0,
   "us_total_invested": 3010.0,
-  "us_current_value": 3326.7,
+  "us_current_value": 3294.4,
   "us_realized_pnl": 0.0,
-  "us_unrealized_pnl": 316.7
+  "us_unrealized_pnl": 284.4
 }
