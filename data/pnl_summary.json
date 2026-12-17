@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T03:14:23+08:00",
+  "last_updated": "2026-12-17T11:39:34+08:00",
   "holdings": {
     "HK:00992": {
       "market": "HK",
@@ -7,13 +7,13 @@
       "currency": "HKD",
       "holding_volume": 1000.0,
       "avg_cost": 34.06,
-      "current_price": 17.93,
-      "price_date": "2026-12-16",
-      "current_value": 17930.0,
+      "current_price": 18.84,
+      "price_date": "2026-12-17",
+      "current_value": 18840.0,
       "total_bought_cost": 34060.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": -16130.0,
-      "total_pnl": -16130.0
+      "unrealized_pnl": -15220.0,
+      "total_pnl": -15220.0
     },
     "HK:06869": {
       "market": "HK",
@@ -21,13 +21,13 @@
       "currency": "HKD",
       "holding_volume": 100.0,
       "avg_cost": 131.0,
-      "current_price": 85.6,
-      "price_date": "2026-12-16",
-      "current_value": 8560.0,
+      "current_price": 86.3,
+      "price_date": "2026-12-17",
+      "current_value": 8630.0,
       "total_bought_cost": 13100.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": -4540.0,
-      "total_pnl": -4540.0
+      "unrealized_pnl": -4470.0,
+      "total_pnl": -4470.0
     },
     "US:AAPL": {
       "market": "US",
@@ -35,21 +35,21 @@
       "currency": "USD",
       "holding_volume": 10.0,
       "avg_cost": 301.0,
-      "current_price": 327.03,
+      "current_price": 326.57,
       "price_date": "2026-12-16",
-      "current_value": 3270.3,
+      "current_value": 3265.7,
       "total_bought_cost": 3010.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": 260.3,
-      "total_pnl": 260.3
+      "unrealized_pnl": 255.7,
+      "total_pnl": 255.7
     }
   },
   "hk_total_invested": 47160.0,
-  "hk_current_value": 26490.0,
+  "hk_current_value": 27470.0,
   "hk_realized_pnl": 0.0,
-  "hk_unrealized_pnl": -20670.0,
+  "hk_unrealized_pnl": -19690.0,
   "us_total_invested": 3010.0,
-  "us_current_value": 3270.3,
+  "us_current_value": 3265.7,
   "us_realized_pnl": 0.0,
-  "us_unrealized_pnl": 260.3
+  "us_unrealized_pnl": 255.7
 }
