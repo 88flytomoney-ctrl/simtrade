@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T10:53:54+08:00",
+  "last_updated": "2026-12-18T23:31:35+08:00",
   "holdings": {
     "HK:00992": {
       "market": "HK",
@@ -7,13 +7,13 @@
       "currency": "HKD",
       "holding_volume": 1000.0,
       "avg_cost": 34.06,
-      "current_price": 18.86,
+      "current_price": 18.92,
       "price_date": "2026-12-18",
-      "current_value": 18860.0,
+      "current_value": 18920.0,
       "total_bought_cost": 34060.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": -15200.0,
-      "total_pnl": -15200.0
+      "unrealized_pnl": -15140.0,
+      "total_pnl": -15140.0
     },
     "HK:06869": {
       "market": "HK",
@@ -21,13 +21,13 @@
       "currency": "HKD",
       "holding_volume": 100.0,
       "avg_cost": 131.0,
-      "current_price": 89.95,
+      "current_price": 88.35,
       "price_date": "2026-12-18",
-      "current_value": 8995.0,
+      "current_value": 8835.0,
       "total_bought_cost": 13100.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": -4105.0,
-      "total_pnl": -4105.0
+      "unrealized_pnl": -4265.0,
+      "total_pnl": -4265.0
     },
     "US:AAPL": {
       "market": "US",
@@ -35,21 +35,21 @@
       "currency": "USD",
       "holding_volume": 10.0,
       "avg_cost": 301.0,
-      "current_price": 328.73,
-      "price_date": "2026-12-17",
-      "current_value": 3287.3,
+      "current_price": 334.85,
+      "price_date": "2026-12-18",
+      "current_value": 3348.5,
       "total_bought_cost": 3010.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": 277.3,
-      "total_pnl": 277.3
+      "unrealized_pnl": 338.5,
+      "total_pnl": 338.5
     }
   },
   "hk_total_invested": 47160.0,
-  "hk_current_value": 27855.0,
+  "hk_current_value": 27755.0,
   "hk_realized_pnl": 0.0,
-  "hk_unrealized_pnl": -19305.0,
+  "hk_unrealized_pnl": -19405.0,
   "us_total_invested": 3010.0,
-  "us_current_value": 3287.3,
+  "us_current_value": 3348.5,
   "us_realized_pnl": 0.0,
-  "us_unrealized_pnl": 277.3
+  "us_unrealized_pnl": 338.5
 }
