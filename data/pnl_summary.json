@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T13:03:34+08:00",
+  "last_updated": "2026-12-30T00:54:33+08:00",
   "holdings": {
     "HK:00992": {
       "market": "HK",
@@ -7,13 +7,13 @@
       "currency": "HKD",
       "holding_volume": 1000.0,
       "avg_cost": 34.06,
-      "current_price": 19.84,
+      "current_price": 19.72,
       "price_date": "2026-12-29",
-      "current_value": 19840.0,
+      "current_value": 19720.0,
       "total_bought_cost": 34060.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": -14220.0,
-      "total_pnl": -14220.0
+      "unrealized_pnl": -14340.0,
+      "total_pnl": -14340.0
     },
     "HK:06869": {
       "market": "HK",
@@ -21,13 +21,13 @@
       "currency": "HKD",
       "holding_volume": 100.0,
       "avg_cost": 131.0,
-      "current_price": 77.45,
+      "current_price": 76.5,
       "price_date": "2026-12-29",
-      "current_value": 7745.0,
+      "current_value": 7650.0,
       "total_bought_cost": 13100.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": -5355.0,
-      "total_pnl": -5355.0
+      "unrealized_pnl": -5450.0,
+      "total_pnl": -5450.0
     },
     "US:AAPL": {
       "market": "US",
@@ -35,21 +35,21 @@
       "currency": "USD",
       "holding_volume": 10.0,
       "avg_cost": 301.0,
-      "current_price": 343.76,
-      "price_date": "2026-12-28",
-      "current_value": 3437.6,
+      "current_price": 343.59,
+      "price_date": "2026-12-29",
+      "current_value": 3435.9,
       "total_bought_cost": 3010.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": 427.6,
-      "total_pnl": 427.6
+      "unrealized_pnl": 425.9,
+      "total_pnl": 425.9
     }
   },
   "hk_total_invested": 47160.0,
-  "hk_current_value": 27585.0,
+  "hk_current_value": 27370.0,
   "hk_realized_pnl": 0.0,
-  "hk_unrealized_pnl": -19575.0,
+  "hk_unrealized_pnl": -19790.0,
   "us_total_invested": 3010.0,
-  "us_current_value": 3437.6,
+  "us_current_value": 3435.9,
   "us_realized_pnl": 0.0,
-  "us_unrealized_pnl": 427.6
+  "us_unrealized_pnl": 425.9
 }
