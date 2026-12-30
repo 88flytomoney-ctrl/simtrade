@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T11:53:07+08:00",
+  "last_updated": "2026-12-31T00:44:33+08:00",
   "holdings": {
     "HK:00992": {
       "market": "HK",
@@ -7,13 +7,13 @@
       "currency": "HKD",
       "holding_volume": 1000.0,
       "avg_cost": 34.06,
-      "current_price": 19.62,
+      "current_price": 19.47,
       "price_date": "2026-12-30",
-      "current_value": 19620.0,
+      "current_value": 19470.0,
       "total_bought_cost": 34060.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": -14440.0,
-      "total_pnl": -14440.0
+      "unrealized_pnl": -14590.0,
+      "total_pnl": -14590.0
     },
     "HK:06869": {
       "market": "HK",
@@ -21,13 +21,13 @@
       "currency": "HKD",
       "holding_volume": 100.0,
       "avg_cost": 131.0,
-      "current_price": 75.25,
+      "current_price": 75.05,
       "price_date": "2026-12-30",
-      "current_value": 7525.0,
+      "current_value": 7505.0,
       "total_bought_cost": 13100.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": -5575.0,
-      "total_pnl": -5575.0
+      "unrealized_pnl": -5595.0,
+      "total_pnl": -5595.0
     },
     "US:AAPL": {
       "market": "US",
@@ -35,21 +35,21 @@
       "currency": "USD",
       "holding_volume": 10.0,
       "avg_cost": 301.0,
-      "current_price": 343.4,
-      "price_date": "2026-12-29",
-      "current_value": 3434.0,
+      "current_price": 340.05,
+      "price_date": "2026-12-30",
+      "current_value": 3400.5,
       "total_bought_cost": 3010.0,
       "realized_pnl": 0.0,
-      "unrealized_pnl": 424.0,
-      "total_pnl": 424.0
+      "unrealized_pnl": 390.5,
+      "total_pnl": 390.5
     }
   },
   "hk_total_invested": 47160.0,
-  "hk_current_value": 27145.0,
+  "hk_current_value": 26975.0,
   "hk_realized_pnl": 0.0,
-  "hk_unrealized_pnl": -20015.0,
+  "hk_unrealized_pnl": -20185.0,
   "us_total_invested": 3010.0,
-  "us_current_value": 3434.0,
+  "us_current_value": 3400.5,
   "us_realized_pnl": 0.0,
-  "us_unrealized_pnl": 424.0
+  "us_unrealized_pnl": 390.5
 }
